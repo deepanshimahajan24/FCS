@@ -1,0 +1,26 @@
+PRACTICAL 6
+Linux memory management commands: free, vmstat; memory allocation system calls
+(malloc, sbrk). Analyse how memory is allocated and used by running processes.
+
+OBJECTIVE
+Understand Linux virtual memory: paging, demand allocation, page cache, and how
+malloc uses brk/sbrk and mmap.
+
+LEARNING OUTCOMES
+- Read free and vmstat output (total, used, free, buff/cache, available, swap).
+- Differentiate VIRT, RSS and SHR.
+- Explain why malloc uses brk()/sbrk() for small blocks and mmap() for large (>=128 KB) blocks.
+- Inspect process address space with /proc/[pid]/maps and pmap.
+
+PROGRAMS
+sbrk_demo.c         : move the program break with sbrk() and restore it
+malloc_threshold.c  : small (10 KB, heap) vs large (500 KB, mmap) allocation
+rss_vs_virt.c       : 100 MB malloc then memset to show virtual vs resident memory
+memory_commands.sh  : free, vmstat and the inspection commands
+
+HOW TO RUN
+  gcc -Wall sbrk_demo.c -o sbrk_demo && ./sbrk_demo
+  gcc -Wall malloc_threshold.c -o malloc_threshold && ./malloc_threshold
+  strace -e trace=brk,mmap,munmap ./malloc_threshold
+  gcc -Wall rss_vs_virt.c -o rss_vs_virt && ./rss_vs_virt   (inspect from a second terminal)
+  bash memory_commands.sh

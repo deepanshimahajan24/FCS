@@ -1,0 +1,27 @@
+PRACTICAL 7
+Version control basics: perform fundamental Git operations such as repository creation,
+staging, committing and viewing commit history.
+
+OBJECTIVE
+Introduce Distributed Version Control with Git: initialise repositories, move files
+between working directory, staging area and repository, and inspect history.
+
+LEARNING OUTCOMES
+- Distinguish untracked/modified, staged and committed states.
+- Install and configure Git.
+- Use git init and git status.
+- Stage and commit with git add and git commit -m.
+- View history with git log (--oneline, --stat, --graph).
+
+COMMAND REFERENCE
+git init            : create a new empty repository
+git status          : show working directory and staging state
+git add <file>      : stage a file
+git add .           : stage all changes
+git commit -m "msg" : save staged changes to history
+git diff            : show unstaged line-by-line differences
+git log             : full commit history
+git log --oneline   : one line per commit
+
+HOW TO RUN
+  Edit the name and email in git_basics.sh, then: bash git_basics.sh

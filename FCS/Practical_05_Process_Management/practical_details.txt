@@ -1,0 +1,30 @@
+PRACTICAL 5
+Process creation and management using fork(), exec() and wait(); parent-child
+relationships and process lifecycle in Linux
+
+OBJECTIVE
+Gain hands-on experience with POSIX process management: process creation, memory
+duplication, executable replacement and parent-child synchronisation.
+
+LEARNING OUTCOMES
+- Create child processes with fork() and branch on the returned PID.
+- Replace a process image with the exec() family (execlp).
+- Synchronise with wait()/waitpid() and read the child exit status.
+- Observe PID/PPID and process hierarchy with ps and pstree.
+
+PROGRAMS
+fork_demo.c : fork a child and print PID and PPID of both processes
+exec_demo.c : child calls execlp("ls", "ls", "-l", NULL)
+wait_demo.c : parent waits for a child that exits with status 42
+
+HOW TO RUN
+  gcc -Wall fork_demo.c -o fork_demo && ./fork_demo
+  gcc -Wall exec_demo.c -o exec_demo && ./exec_demo
+  gcc -Wall wait_demo.c -o wait_demo && ./wait_demo
+  or: bash run.sh
+
+EXPECTED OUTPUT (wait_demo)
+  [PARENT] Waiting for child (PID: <pid>) to complete...
+  [CHILD] Working... sleeping for 2 seconds.
+  [CHILD] Exiting with status code 42.
+  [PARENT] Child PID <pid> finished normally with exit code: 42

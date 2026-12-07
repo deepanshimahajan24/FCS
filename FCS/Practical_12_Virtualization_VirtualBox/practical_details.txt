@@ -1,0 +1,29 @@
+PRACTICAL 12 (Experiment 12)
+Virtualization: creating and using a virtual machine (Ubuntu on Oracle VirtualBox)
+
+AIM
+To understand virtualization by creating and using a VM in a virtualization environment.
+
+REQUIREMENTS
+Computer/laptop, Oracle VirtualBox, Ubuntu ISO, 4 GB RAM recommended, Internet.
+
+THEORY
+Virtualization lets one physical computer run several virtual machines, each with its
+own OS, CPU, RAM, storage and network.
+Physical Computer -> VirtualBox -> Virtual Machine -> Ubuntu Linux
+
+PROCEDURE
+Part A: install VirtualBox; New VM named Ubuntu-Lab (Linux, Ubuntu 64-bit);
+  RAM 2048 MB; create VDI virtual disk, dynamically allocated, 20 GB; start the VM,
+  select the Ubuntu ISO, install Ubuntu and create a user.
+Part B: in the VM terminal run pwd, ls, mkdir lab, cd lab,
+  echo "Virtualization Lab" > test.txt, cat test.txt, uname -a, free -h
+  (see vm_operations.sh).
+
+OBSERVATION
+Software: Oracle VirtualBox | VM: Ubuntu-Lab | Guest OS: Ubuntu Linux
+RAM: 2 GB | Disk: 20 GB | Directory: lab | File: test.txt | Content: Virtualization Lab
+
+RESULT
+VM Ubuntu-Lab was created with VirtualBox, Ubuntu was installed and basic operations
+were performed, demonstrating virtualization.

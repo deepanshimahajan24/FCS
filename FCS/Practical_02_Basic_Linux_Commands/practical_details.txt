@@ -1,0 +1,35 @@
+PRACTICAL 2
+Basic Commands of Linux OS: Navigation (ls, cd), File manipulation (cp, mv, rm),
+Viewing (cat, less), whereis, whatis and their options
+
+OBJECTIVE
+Build command-line fluency: navigate the filesystem, manage files safely, inspect text
+files and find command locations and documentation.
+
+LEARNING OUTCOMES
+- Navigate with absolute and relative paths using cd and ls.
+- Copy, move, rename and remove files with cp, mv and rm.
+- View files with cat (whole file) and less (paginated).
+- Locate binaries and manuals with whereis and whatis.
+- Use options -l, -a, -r, -i, -f to control behaviour and avoid data loss.
+
+COMMANDS AND OPTIONS COVERED
+ls  : -l long, -a hidden, -h human sizes, -R recursive, -t by time
+cd  : ~ home, .. parent, - previous, / root
+cp  : -r recursive, -i interactive, -v verbose, -u update
+mv  : -i prompt, -f force, -v verbose, -n no-overwrite
+rm  : -r recursive, -f force, -i prompt, -d empty dirs
+cat : -n number lines, -b number non-empty, -E show $, -s squeeze blanks
+less: -N line numbers, /pattern search, G end, g start, q quit
+whereis: -b binary, -m manual, -s source
+whatis : -w wildcard, -r regex
+
+PROCEDURE
+1. Create ~/linux_lab/docs and cd into it.
+2. Create sample.txt with echo and redirection, copy it, rename it with mv.
+3. View with cat -n and less /etc/passwd.
+4. Query with whereis ls, whatis cat, whatis less.
+5. Clean up with rm -r -i ~/linux_lab.
+
+HOW TO RUN
+  bash practical_02_basic_commands.sh

@@ -1,0 +1,45 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+Student : Deepanshi Mahajan | Roll No: 2610990235 | Group: G10
+Faculty : Dr. Sunil Gupta, Chitkara University
+
+PRACTICAL 1
+a) Installation: Configuration & Customisations of Linux
+b) Introduction to GCC compiler: Basics of GCC, Compilation and Execution of a program
+c) Time stamping, Automating the execution using makefile
+
+OBJECTIVE
+a) Install and configure Ubuntu Linux on an Oracle VirtualBox virtual machine.
+b) Understand the GCC toolchain and how C source code becomes an executable.
+c) Automate multi-file builds with make, using file timestamps to rebuild only what changed.
+
+LEARNING OUTCOMES
+- Create and configure a VM (RAM, CPU, VDI disk) and install Linux from an ISO.
+- Explain the four compilation stages: preprocessing, compilation, assembly, linking.
+- Use the gcc flags -E, -S, -c, -o and -Wall and inspect .i, .s and .o files.
+- Write a Makefile with targets, dependencies and a clean rule.
+
+PROCEDURE SUMMARY
+1(a) Install VirtualBox, download the Ubuntu ISO, create a new VM, allocate RAM,
+     create a dynamically allocated VDI disk, attach the ISO, start the VM,
+     complete the installer, then eject the ISO and restart.
+1(b) Verify gcc with "gcc --version" (install build-essential if missing).
+     Write hello.c, compile with "gcc hello.c -o hello" and run ./hello.
+1(c) Write main.c, add.c, sub.c, mul.c and calc.h, then the Makefile.
+     Run "make" to build test.exe, "./test.exe" to run it and "make clean" to remove build files.
+
+FILES IN THIS FOLDER
+hello.c, main.c, add.c, sub.c, mul.c, calc.h, Makefile, practical_01_commands.sh
+
+HOW TO RUN
+  bash practical_01_commands.sh      (or run the commands one by one)
+
+NOTE
+The source in the PDF had typing slips (curly quotes, "gcc – o", and mul printing
+variable b). They are corrected here so the code compiles and prints the right output.
+
+EXPECTED OUTPUT
+  Hello World!
+  Welcome to main
+  sum is 7
+  sub is 1
+  mul is 6

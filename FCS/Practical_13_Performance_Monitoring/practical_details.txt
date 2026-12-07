@@ -1,0 +1,28 @@
+PRACTICAL 13 (Experiment 13)
+System performance monitoring using top, htop, vmstat, iostat and free
+(CPU, memory, disk and processes)
+
+AIM
+To analyse system performance by monitoring CPU use, memory, disk activity and
+running processes with Linux monitoring commands.
+
+REQUIREMENTS
+Ubuntu/Linux machine or VM, terminal.
+
+COMMANDS
+top    : running processes, CPU and memory usage (q to quit)
+htop   : interactive process and resource viewer (F10 to exit); sudo apt install htop
+vmstat : process, memory, swap and CPU activity; "vmstat 2" refreshes every 2 s
+iostat : CPU and disk I/O statistics; sudo apt install sysstat
+free -h: total, used, free, available memory and swap in readable units
+
+OBSERVATION TABLE
+1 top     - CPU & Processes
+2 htop    - CPU, Memory & Processes
+3 vmstat  - CPU & Memory
+4 iostat  - Disk Activity
+5 free -h - Memory & Swap
+
+RESULT
+The performance of the Linux system was analysed by monitoring CPU utilisation, memory
+usage, disk activity and running processes with top, htop, vmstat, iostat and free.

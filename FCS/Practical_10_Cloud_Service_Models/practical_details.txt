@@ -1,0 +1,28 @@
+PRACTICAL 10 (Experiment 10)
+Cloud computing service models: IaaS, PaaS and SaaS
+
+AIM
+To understand IaaS, PaaS and SaaS and perform a simple cloud-based practical activity.
+
+SERVICE MODELS
+IaaS - Infrastructure as a Service: virtual machines, storage, networks over the Internet.
+       Examples: Google Compute Engine, Amazon EC2. (Rent a computer from the cloud.)
+PaaS - Platform as a Service: ready platform to develop and deploy apps; provider manages
+       servers and OS. Examples: Google App Engine, Azure App Service.
+SaaS - Software as a Service: complete applications used online.
+       Examples: Gmail, Google Docs, Microsoft 365.
+
+PROCEDURE
+Part A (IaaS): In Google Cloud Console go to Compute Engine > VM Instances > Create
+  Instance. Name it cloud-lab, choose Ubuntu and a small machine type, create, then SSH.
+  Run: pwd, ls, mkdir cloudlab, cd cloudlab, echo "Hello Cloud" > test.txt, cat test.txt
+  (see iaas_vm_commands.sh).
+Part B (PaaS): Open Google App Engine and observe deployment without server management.
+Part C (SaaS): Open Google Docs, create a document, type text, save and share it.
+
+OBSERVATION
+A VM was created and accessed in the cloud and basic Linux commands ran successfully (IaaS).
+
+RESULT
+IaaS, PaaS and SaaS were studied. IaaS was demonstrated by creating a cloud VM, while
+PaaS and SaaS were understood through cloud platforms and online software.

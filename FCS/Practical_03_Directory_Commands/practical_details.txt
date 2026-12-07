@@ -1,0 +1,25 @@
+PRACTICAL 3
+Directory-oriented commands: cd, pwd, mkdir, rmdir and their options
+
+OBJECTIVE
+Manage the Linux directory hierarchy: print the working directory, change directory,
+build nested trees with permissions and remove empty trees safely.
+
+LEARNING OUTCOMES
+- Show the current path with pwd in logical (-L) and physical (-P) modes.
+- Navigate with cd shortcuts (~, .., -, /).
+- Create nested directories with mkdir -p and set permissions with -m.
+- Remove empty directories with rmdir, including parent chains with -p.
+
+COMMANDS AND OPTIONS COVERED
+pwd  : -L logical (default), -P physical (resolves symlinks)
+cd   : cd / cd ~ home, .. parent, - previous ($OLDPWD), / root, -P physical
+mkdir: -p parents, -m mode, -v verbose
+rmdir: -p parents, -v verbose, --ignore-fail-on-non-empty
+
+EXAMPLES
+  mkdir -pm 755 app/build/logs/2026
+  rmdir -pv grandparent/parent/nested
+
+HOW TO RUN
+  bash practical_03_directory_commands.sh

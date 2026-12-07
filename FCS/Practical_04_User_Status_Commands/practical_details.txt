@@ -1,0 +1,26 @@
+PRACTICAL 4
+Basic and user status commands: su, sudo, man, help, history, who, whoami, id, uname,
+uptime, free, tty, cal, date, hostname, reboot, clear and their options
+
+OBJECTIVE
+Learn session management, privilege escalation, system health monitoring and
+terminal control in Linux.
+
+LEARNING OUTCOMES
+- Verify user context and sessions with whoami, id, who, tty.
+- Switch privileges with su and sudo.
+- Monitor system status with uname, uptime, free, hostname, date, cal.
+- Get help and history with man, help, history.
+- Control the terminal and restart with clear and reboot.
+
+COMMANDS AND OPTIONS COVERED
+whoami ; id (-u -g -G -n) ; who (-H -b -a) ; tty (-s)
+su (- / -l, -c) ; sudo (-u, -i, -l, -v, -k)
+uname (-a -s -r -m) ; uptime (-p -s) ; free (-h -m -g -s)
+hostname (-i -I -f) ; date (-u, +FORMAT, -s) ; cal (-3 -y -j)
+man (-k, -f) ; help (-d -m) ; history (N, -c, -d)
+clear (-x) ; reboot (-f, -p)
+
+HOW TO RUN
+  bash practical_04_user_status_commands.sh
+  (su and reboot are commented out because they need interaction or restart the machine.)

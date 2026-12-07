@@ -1,0 +1,27 @@
+PRACTICAL 9
+Create and manage a GitHub repository and synchronise local and remote repositories
+using basic Git commands.
+
+OBJECTIVE
+Learn remote version control: link local repos to GitHub, publish commits, clone
+and synchronise changes between environments.
+
+LEARNING OUTCOMES
+- Create a remote repository on GitHub.
+- Link a local repo with git remote add; inspect with git remote -v.
+- Publish with git push -u origin main.
+- Clone with git clone; sync with git fetch and git pull.
+
+PREREQUISITES
+Git installed, a GitHub account, and authentication (SSH key or Personal Access Token).
+
+COMMAND REFERENCE
+git remote add <name> <url> : bind a remote alias (usually origin)
+git remote -v               : list remotes
+git push -u origin main     : upload commits and set upstream
+git clone <url> [dir]       : copy a remote repo
+git fetch <remote>          : download updates without merging
+git pull <remote> <branch>  : fetch + merge
+
+HOW TO RUN
+  Set USER_NAME in github_sync.sh, then: bash github_sync.sh

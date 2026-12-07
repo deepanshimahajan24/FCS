@@ -1,0 +1,30 @@
+PRACTICAL 11 (Experiment 11)
+Cloud-based virtual machine: creating an Ubuntu VM on Google Cloud Compute Engine
+and performing basic Linux operations
+
+AIM
+To create and configure a cloud-based virtual machine and perform basic Linux
+operations on it.
+
+THEORY
+A Virtual Machine is a software-based computer running on physical or cloud hardware.
+A cloud VM is hosted on a cloud platform and managed over the Internet.
+
+PROCEDURE
+1. Open Google Cloud Console and sign in.
+2. Navigation Menu > Compute Engine > VM Instances > Create Instance.
+3. Configure: Name cloud-lab-vm, OS Ubuntu Linux, small/basic machine type,
+   Ubuntu boot disk, default network. Click Create.
+4. Click SSH on cloud-lab-vm to open a browser terminal.
+
+COMMANDS (cloud_vm_operations.sh)
+pwd (current dir) | ls (list) | mkdir cloudlab | cd cloudlab
+echo "Cloud Computing Lab" > test.txt | cat test.txt
+whoami (user) | free -h (memory) | df -h (disk) | uname -a (OS/kernel)
+
+EXPECTED OUTPUT (cat test.txt)
+  Cloud Computing Lab
+
+RESULT
+A cloud-based Ubuntu VM was created and basic operations (directories, files, memory,
+disk space and system information) were performed successfully.

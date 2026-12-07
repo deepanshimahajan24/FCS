@@ -1,0 +1,22 @@
+PRACTICAL 8
+Basic Linux command-line operations: file management, directory navigation, file
+viewing and command help
+
+OBJECTIVE
+Build foundations in the Linux CLI: navigate the hierarchy, manage files and
+directories, inspect text and use built-in documentation.
+
+LEARNING OUTCOMES
+- Navigate with pwd, cd, ls using absolute and relative paths.
+- Create, copy, move/rename and remove with touch, mkdir, cp, mv, rm, rmdir.
+- View files with cat, less, head, tail.
+- Get help with man, whatis, info and --help.
+
+QUICK REFERENCE
+pwd ; ls (-l -a -h) ; cd (~ .. -) ; mkdir (-p -v) ; touch
+cp (-r -i) ; mv (-i -v) ; rm (-r -f -i)
+cat (-n) ; less (-N, /, q) ; head/tail (-n N)
+man (section numbers) ; whatis ; --help
+
+HOW TO RUN
+  bash cli_operations.sh
